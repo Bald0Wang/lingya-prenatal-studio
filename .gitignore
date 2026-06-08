@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+storage/
+checkpoints/
+.last-job-id
+
+# Runtime and private resource files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.wma
+*.pdf
+*.epub
+*.doc
+*.docx
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.7z
+*.rar
+
+# Model weights and caches
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+__pycache__/
+*.py[cod]
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

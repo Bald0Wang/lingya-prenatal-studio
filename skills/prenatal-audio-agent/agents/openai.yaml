@@ -1,0 +1,5 @@
+interface:
+  display_name: "聆芽胎教音频 Agent"
+  short_description: "无需打开前端界面，快速生成、审核、跟踪并发送胎教音频作品"
+  brand_color: "#137E72"
+  default_prompt: "使用 $prenatal-audio-agent 根据参考声音为宝宝生成一段胎教音频。"

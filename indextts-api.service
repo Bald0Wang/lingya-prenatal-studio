@@ -1,0 +1,19 @@
+[Unit]
+Description=IndexTTS Dedicated API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/pipi/index-tts
+Environment=HF_ENDPOINT=https://hf-mirror.com
+Environment=HF_HUB_CACHE=/home/pipi/index-tts/checkpoints/hf_cache
+Environment=CUDA_HOME=/usr/local/cuda
+Environment=INDEXTTS_MODEL_DIR=/home/pipi/index-tts/checkpoints
+Environment=INDEXTTS_API_PORT=8790
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/pipi/index-tts/.venv/bin/python /mnt/f/workspace/胎教/prenatal-studio/server/tts_service.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
